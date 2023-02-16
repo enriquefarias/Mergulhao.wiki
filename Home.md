@@ -17,6 +17,9 @@ Mover a pasta oil_spill para o diretório: ~/catkin_ws/src/uuv_simulator/uuv_gaz
 
 Mover o arquivo adapted.launch para a pasta: ~/catkin_ws/src/rexrov2/rexrov2_control/launch
 
+
+
+
 *editar cenário para colocação da ilustração da mancha.
 
 Antes de rodar, é necessário rodar na raiz da workspace os comandos: catkin_make e o comando: source devel/setup.bash
