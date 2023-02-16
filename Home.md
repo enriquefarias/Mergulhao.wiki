@@ -1,5 +1,7 @@
 Welcome to the Mergulhão wiki!
 
+Para ter acesso ao arquivo de modelagem 3D do veículo no OnShape acesse o link: https://cad.onshape.com/documents/96ae5351ab1dba0ef9ee6292/w/da9a80516ddb205a94226402/e/22e2710b028e0511f42f3900?renderMode=0&uiState=63ed93f95466d94f8a57f059
+
 Requisitos para rodar a simulação é necessário obter alguma das seguintes distribuições do ROS: Kinect, Lunar ou Melodic.
 - Acesse a documentação das distribuições do ROS em: http://wiki.ros.org/Distributions
 
