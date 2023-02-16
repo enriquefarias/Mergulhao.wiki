@@ -4,10 +4,26 @@ Requisitos para rodar a simulação é necessário obter alguma das seguintes di
 - Acesse a documentação das distribuições do ROS em: http://wiki.ros.org/Distributions
 
 Para rodar a simulação é necessário criar uma workspace no ROS e baixar o pacote de simulação UUV Simulator.
-- Verificar como criar uma workspace em: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+- Verifique como criar uma workspace em: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
 - Acesse a documentação do UUV Simulator em: https://uuvsimulator.github.io/
 - Comando para baixar o pacote na workspace: https://github.com/uuvsimulator/uuv_simulator.git
 
 Após baixar o pacote de simulação, é necessário baixar este repositório na workspace do ROS.
 
-Comando: git clone 
+Comando: git clone https://github.com/enriquefarias/Mergulhao.git
+
+*editar cenário para colocação da ilustração da mancha.
+
+Antes de rodar, é necessário rodar na raiz da workspace os comandos: catkin_make e o comando: source devel/setup.bash
+
+Para rodar o pacote de simulação do mergulhão, siga os comandos listados abaixo (abra 4 janelas diferentes no terminal).
+
+- Rodar o mundo no gazebo: roslaunch uuv_gazebo_worlds ocean_waves.launch 
+- Incluir o robô na simulação: roslaunch rexrov2_description upload_rexrov2.launch 
+- Habilitar o controle do propulsor: roslaunch rexrov2_control start_thruster_manager.launch
+- Ativar o propulsor na simulação:   rostopic pub /rexrov2/thruster_manager/input geometry_msgs/Wrench (siga completando com TAB)
+
+
+
+
+
